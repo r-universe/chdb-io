@@ -1,0 +1,10 @@
+{
+  "id": 192989562,
+  "created_at": "2026-12-14T22:18:51.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["chdb-r", "chdb-io.r-universe.dev"]
+}
